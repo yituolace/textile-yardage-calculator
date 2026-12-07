@@ -1,0 +1,11 @@
+{
+  "name": "textile-yardage-calculator",
+  "version": "1.0.0",
+  "description": "Exact roll planning and yard-to-meter quote comparison for textiles",
+  "type": "module",
+  "exports": "./src/yardage-calculator/math.js",
+  "license": "MIT",
+  "author": "YiTuo Lace",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test", "build:demo": "node scripts/build-demo.js" }
+}
